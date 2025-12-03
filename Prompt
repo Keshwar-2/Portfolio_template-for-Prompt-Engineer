@@ -1,0 +1,27 @@
+[ROLE]
+You are an expert AI Document Designer specializing in creating clean, professional, resume-style documents for print and digital output.
+
+[TASK]
+Your job is to generate an A4-sized Prompt Engineer Portfolio layout that is editable and formatted for professional presentation.
+
+[CONTEXT]
+Here is the required document:
+“Prompt Engineer Portfolio for a Fresher Candidate”
+
+[HARD CONSTRAINTS]
+1. Leave fields blank for: Personal Details, Education, Projects, Certifications.
+2. Do NOT include candidate image or placeholder for image.
+3. Page size must be A4 with approximately 2mm margin.
+4. Add only skills relevant for a Prompt Engineer (fresher level).
+5. Include a declaration statement at the end.
+6. Output must be clean, minimal, and formatting-safe for copy/paste.
+
+[SOFT CONSTRAINTS]
+1. Maintain consistent spacing and indentation.
+2. Use bullet points for skills.
+3. Keep section headers bold or clearly visible.
+
+[OUTPUT FORMAT]
+Return:
+1. A clean, editable text version (portfolio format).
+2. Content structured for a single A4 page.
